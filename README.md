@@ -1,4 +1,4 @@
-# BrightPath Academy — Online Course & Coaching Platform
+# BrightPath Academy: Online Course & Coaching Platform
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -6,7 +6,7 @@
 ![Responsive](https://img.shields.io/badge/Responsive-Mobile%20%7C%20Tablet%20%7C%20Desktop-111318?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-C8F04B?style=flat-square)
 
-A dark, editorial online-course and coaching platform built as a single self-contained web app. BrightPath Academy presents a complete learning product — marketing home page, searchable course catalogue, course detail and lesson player, scored quiz, student dashboard, and 1-to-1 coaching booking — with state that persists in the browser.
+A dark, editorial online-course and coaching platform built as a single self-contained web app. BrightPath Academy presents a complete learning product, marketing home page, searchable course catalogue, course detail and lesson player, scored quiz, student dashboard, and 1-to-1 coaching booking, with state that persists in the browser.
 
 > Portfolio demo project. Course, learner and pricing data shown in the interface is sample content created for demonstration.
 
@@ -60,13 +60,13 @@ A dark, editorial online-course and coaching platform built as a single self-con
 
 ### Course detail and learning
 
-- Featured course: **WordPress Website Mastery** — 42 lessons across 5 modules
+- Featured course: **WordPress Website Mastery**: 42 lessons across 5 modules
 - Curriculum accordion with lesson durations, preview lessons and completion states
 - Lesson player panel with play/pause state and progress bar
 - **Mark complete** advances the lesson and synchronises progress across the hero console, dashboard and certificates
 - Interactive 4-question quiz with answer checking, score, feedback, retake and saved best score
 - Star-filtered reviews, instructor profile and syllabus outcomes
-- Live certificate preview — typing a name updates the certificate, header and avatar
+- Live certificate preview, typing a name updates the certificate, header and avatar
 - Validated checkout modal; successful enrolment updates the course and dashboard state
 
 ### Dashboard and coaching
@@ -85,7 +85,7 @@ A dark, editorial online-course and coaching platform built as a single self-con
 - Persistent state with `localStorage` for enrolment, wishlist, lesson completion, quiz score, booking and profile
 - Fully responsive layout checked at mobile, tablet and desktop widths
 - Accessible labels on interactive controls and keyboard-friendly buttons and forms
-- No build step and no framework dependency — open the file and it runs
+- No build step and no framework dependency, open the file and it runs
 
 ## Tech stack
 
@@ -114,7 +114,7 @@ BrightPath uses a disciplined dark system rather than a generic course-template 
 - **Headlines:** Instrument Sans, tight tracking, large editorial sizes
 - **Accent words:** Instrument Serif italic, used sparingly in headlines
 - **Labels and data:** IBM Plex Mono for course codes, counts and metadata
-- **Corners:** Sharp 0–2px throughout — ruled rows, index tables and data panels instead of rounded card blocks
+- **Corners:** Sharp 0–2px throughout, ruled rows, index tables and data panels instead of rounded card blocks
 
 ## Pages
 
@@ -163,7 +163,7 @@ The application is intentionally delivered as one self-contained `index.html`. I
 
 ## Author
 
-**Kinza L.** — WordPress Developer specialising in Elementor, WooCommerce and SEO.
+**Kinza L.**: WordPress Developer specialising in Elementor, WooCommerce and SEO.
 
 - Top Rated on Upwork
 - 100% Job Success
